@@ -1,0 +1,11 @@
+name: An idea
+description: Something Wattful could do, or do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see or do?
+      description: The situation you're in is more useful than the solution
+    validations:
+      required: true
